@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.formalName}`,
   },
   description: site.description,
-  keywords: [...site.keywords, site.name, site.formalName, site.nameZh],
+  keywords: [...site.keywords, site.name, site.formalName],
   alternates: {
     canonical: "/",
   },
@@ -53,7 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: company.legalName,
-      alternateName: [site.formalName, site.name, site.formalNameAlt, site.nameZh],
+      alternateName: [site.formalName, site.name, site.formalNameAlt],
       description: site.description,
       email: site.email,
       telephone: site.phoneTel,

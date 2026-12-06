@@ -47,7 +47,7 @@ export function SignatureStoneGallery({
                 <p className="text-sm text-bronze">{scene.stone}</p>
               </div>
               <p className="mt-1 text-xs tracking-[0.12em] text-muted-foreground uppercase">
-                {scene.trend} · {scene.nameZh}
+                {scene.trend}
               </p>
               <p className="mt-2 max-w-xl text-muted-foreground">
                 {scene.blurb}

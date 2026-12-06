@@ -4,12 +4,8 @@ export const company = {
   marketingName: "SONABUILD",
   formalName: "SonaBuild",
   formalNameAlt: "SONA",
-  nameZh: "豪诺",
-  nameZhAlt: "苏娜",
   tagline: "Whole-House Building Materials & Project Solutions",
   taglineSecondary: "China Project Sourcing Partner",
-  taglineZh: "全屋建材与工程解决方案",
-  taglineSecondaryZh: "中国项目采购合作伙伴",
   summary:
     "FOSHAN CIJI TECHNOLOGY CO., LTD operates SonaBuild (SONABUILD) as a China project sourcing partner for whole-house building materials and project solutions — stone, surfaces, and coordinated finishes from specification through QC and export.",
   location: "Foshan, Guangdong · China project sourcing for homes & developments worldwide",
@@ -38,13 +34,11 @@ export const brandPillars = [
   {
     id: "whole-house",
     title: "Whole-House Building Materials & Project Solutions",
-    titleZh: "全屋建材与工程解决方案",
     body: "Home Building Materials and Construction Materials planned together — Kitchen Cabinets, Custom Cabinets, Windows and Doors, stone, and finishes for Whole House Customization and Luxury Home Design projects.",
   },
   {
     id: "china-sourcing",
     title: "China Project Sourcing Partner",
-    titleZh: "中国项目采购合作伙伴",
     body: "China Building Materials Supplier and Building Materials Sourcing China under SonaBuild — Custom Cabinet Manufacturer coordination, Wholesale Building Materials lots, photo approval, QC, and export.",
   },
 ] as const;
@@ -53,12 +47,8 @@ export const site = {
   name: "SONABUILD",
   formalName: "SonaBuild",
   formalNameAlt: "SONA",
-  nameZh: "豪诺",
-  nameZhAlt: "苏娜",
   tagline: "Whole-House Building Materials & Project Solutions",
   taglineSecondary: "China Project Sourcing Partner",
-  taglineZh: "全屋建材与工程解决方案",
-  taglineSecondaryZh: "中国项目采购合作伙伴",
   logo: "/brand/sona-logo-light.jpg",
   description:
     "SonaBuild (SONABUILD) is a Building Materials Supplier China and Construction Materials Supplier for Home Renovation, Kitchen Cabinets, Custom Cabinets, Windows and Doors, Whole House Customization, Wholesale Building Materials, and Building Materials Sourcing China.",
@@ -105,23 +95,18 @@ export const site = {
     "SonaBuild",
     "sonabuild",
     "SONA",
-    "豪诺",
     "Whole-House Building Materials & Project Solutions",
     "China Project Sourcing Partner",
   ],
 } as const;
 
 export const factoryPartner = {
-  nameZh: "福建省璟灏石业有限责任公司",
   nameEn: "Fujian Jinghao Stone Industry Co., Ltd.",
   brand: "Jinghao Stone",
-  brandZh: "璟灏石业",
   region: "China Stone Capital — Quanzhou / Nan'an, Fujian",
-  addressZh: "福建省泉州市南安市水头镇 · 赫景石材城璟灏石业（曾庄村旁）",
   addressEn:
     "Hejing Stone City, Shuitou Town, Nan'an, Quanzhou, Fujian (near Zengzhuang Village)",
   teamSize: "60–100 people",
-  philosophyZh: "匠心品质、诚信共赢",
   philosophyEn: "Craftsmanship quality · Honest partnership",
   profileImage: "/brand/jinghao-logo.png",
   logo: "/brand/jinghao-logo.png",
@@ -129,8 +114,8 @@ export const factoryPartner = {
   summary:
     "Selected China factory capacity supports SonaBuild project lots. Partner workshops are capacity only — customer-facing sourcing and branding stay with SONABUILD / SonaBuild as your China Project Sourcing Partner.",
   channels: {
-    nickname: "璟灏石业",
-    locationPill: "泉州市·福建省璟灏石业有限责任公司",
+    nickname: "Jinghao Stone",
+    locationPill: "Quanzhou · Fujian Jinghao Stone Industry Co., Ltd.",
     url: "https://weixin.qq.com/sph/AxlNeR2ezz",
     shortUri: "AxlNeR2ezz",
     postedAt: "2026-05-24",
@@ -138,7 +123,7 @@ export const factoryPartner = {
     coverAlt:
       "Shop floor layout of polished exotic stone pieces for residential countertops and panels",
     insights: [
-      "Official Channels account nickname: 璟灏石业",
+      "Official Channels account nickname: Jinghao Stone",
       "Quanzhou · Fujian Jinghao Stone Industry Co., Ltd.",
       "Polished exotic slabs and special-shaped pieces suited to residential tops and panels",
       "Radius corners and curved pieces for luxury residential detailing",
@@ -602,55 +587,54 @@ export const searchTopics = [
  * Core 15 English keywords (kept for SEO meta) + channel roles.
  */
 export const coreKeywords = [
-  { phrase: "Building Materials", meaningZh: "建筑材料", value: 5, tier: "traffic", channel: "seo", vertical: "eu-us-trade", href: "/#pillars" },
-  { phrase: "Home Renovation", meaningZh: "房屋翻新", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/signature-stone" },
-  { phrase: "Kitchen Cabinets", meaningZh: "厨房橱柜", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/kitchen-countertops" },
-  { phrase: "Custom Cabinets", meaningZh: "定制柜", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/kitchen-countertops" },
-  { phrase: "Interior Design", meaningZh: "室内设计", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/signature-stone" },
-  { phrase: "Home Remodeling", meaningZh: "房屋改造", value: 5, tier: "traffic", channel: "seo", vertical: "villa-custom", href: "/luxury-estate-stone" },
-  { phrase: "Building Materials Supplier", meaningZh: "建材供应商", value: 5, tier: "intent", channel: "seo", vertical: "project-procurement", href: "/factory" },
-  { phrase: "Whole House Customization", meaningZh: "全屋定制", value: 4, tier: "brand", channel: "brand", vertical: "villa-custom", href: "/#pillars" },
-  { phrase: "Construction Materials", meaningZh: "工程建筑材料", value: 5, tier: "traffic", channel: "seo", vertical: "project-procurement", href: "/factory" },
-  { phrase: "Luxury Home Design", meaningZh: "高端住宅设计", value: 4, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/luxury-estate-stone" },
-  { phrase: "Windows and Doors", meaningZh: "门窗", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/#enquiry" },
-  { phrase: "Home Building Materials", meaningZh: "住宅建材", value: 5, tier: "traffic", channel: "seo", vertical: "china-supply-chain", href: "/#pillars" },
-  { phrase: "China Building Materials Supplier", meaningZh: "中国建材供应商", value: 5, tier: "intent", channel: "seo", vertical: "china-supply-chain", href: "/factory" },
-  { phrase: "One Stop Building Materials", meaningZh: "一站式建材供应", value: 5, tier: "intent", channel: "seo", vertical: "china-supply-chain", href: "/#pillars" },
-  { phrase: "Building Materials Sourcing", meaningZh: "建材采购整合", value: 5, tier: "intent", channel: "seo", vertical: "project-procurement", href: "/factory" },
+  { phrase: "Building Materials", value: 5, tier: "traffic", channel: "seo", vertical: "eu-us-trade", href: "/#pillars" },
+  { phrase: "Home Renovation", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/signature-stone" },
+  { phrase: "Kitchen Cabinets", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/kitchen-countertops" },
+  { phrase: "Custom Cabinets", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/kitchen-countertops" },
+  { phrase: "Interior Design", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/signature-stone" },
+  { phrase: "Home Remodeling", value: 5, tier: "traffic", channel: "seo", vertical: "villa-custom", href: "/luxury-estate-stone" },
+  { phrase: "Building Materials Supplier", value: 5, tier: "intent", channel: "seo", vertical: "project-procurement", href: "/factory" },
+  { phrase: "Whole House Customization", value: 4, tier: "brand", channel: "brand", vertical: "villa-custom", href: "/#pillars" },
+  { phrase: "Construction Materials", value: 5, tier: "traffic", channel: "seo", vertical: "project-procurement", href: "/factory" },
+  { phrase: "Luxury Home Design", value: 4, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/luxury-estate-stone" },
+  { phrase: "Windows and Doors", value: 5, tier: "traffic", channel: "social", vertical: "villa-custom", href: "/#enquiry" },
+  { phrase: "Home Building Materials", value: 5, tier: "traffic", channel: "seo", vertical: "china-supply-chain", href: "/#pillars" },
+  { phrase: "China Building Materials Supplier", value: 5, tier: "intent", channel: "seo", vertical: "china-supply-chain", href: "/factory" },
+  { phrase: "One Stop Building Materials", value: 5, tier: "intent", channel: "seo", vertical: "china-supply-chain", href: "/#pillars" },
+  { phrase: "Building Materials Sourcing", value: 5, tier: "intent", channel: "seo", vertical: "project-procurement", href: "/factory" },
 ] as const;
 
 /** Social visual-attraction keywords — Instagram / Pinterest / TikTok / YouTube */
 export const socialVisualKeywords = [
-  { phrase: "Luxury Home Design", meaningZh: "高端住宅设计", platform: "Instagram · Pinterest", href: "/luxury-estate-stone" },
-  { phrase: "Kitchen Design", meaningZh: "厨房设计", platform: "Instagram · TikTok", href: "/kitchen-countertops" },
-  { phrase: "Dream Home", meaningZh: "梦想之家", platform: "Pinterest · YouTube", href: "/signature-stone" },
-  { phrase: "Modern Villa", meaningZh: "现代别墅", platform: "Instagram · Pinterest", href: "/luxury-estate-stone" },
-  { phrase: "Home Renovation", meaningZh: "房屋翻新", platform: "YouTube · TikTok", href: "/signature-stone" },
-  { phrase: "Custom Cabinets", meaningZh: "定制柜", platform: "Instagram · Pinterest", href: "/kitchen-countertops" },
+  { phrase: "Luxury Home Design", platform: "Instagram · Pinterest", href: "/luxury-estate-stone" },
+  { phrase: "Kitchen Design", platform: "Instagram · TikTok", href: "/kitchen-countertops" },
+  { phrase: "Dream Home", platform: "Pinterest · YouTube", href: "/signature-stone" },
+  { phrase: "Modern Villa", platform: "Instagram · Pinterest", href: "/luxury-estate-stone" },
+  { phrase: "Home Renovation", platform: "YouTube · TikTok", href: "/signature-stone" },
+  { phrase: "Custom Cabinets", platform: "Instagram · Pinterest", href: "/kitchen-countertops" },
 ] as const;
 
 /** Independent-site RFQ / Google SEO procurement keywords */
 export const seoProcurementKeywords = [
-  { phrase: "Building Materials Supplier China", meaningZh: "中国建材供应商", href: "/factory" },
-  { phrase: "Custom Cabinet Manufacturer", meaningZh: "定制橱柜厂家", href: "/#enquiry" },
-  { phrase: "Wholesale Building Materials", meaningZh: "建材批发", href: "/factory" },
-  { phrase: "Building Materials Sourcing China", meaningZh: "中国建材采购整合", href: "/factory" },
-  { phrase: "Construction Materials Supplier", meaningZh: "工程建材供应商", href: "/factory" },
+  { phrase: "Building Materials Supplier China", href: "/factory" },
+  { phrase: "Custom Cabinet Manufacturer", href: "/#enquiry" },
+  { phrase: "Wholesale Building Materials", href: "/factory" },
+  { phrase: "Building Materials Sourcing China", href: "/factory" },
+  { phrase: "Construction Materials Supplier", href: "/factory" },
 ] as const;
 
 export const keywordVerticals = [
-  { id: "eu-us-trade", label: "EU & US building materials trade", labelZh: "欧美建材外贸" },
-  { id: "villa-custom", label: "Villa whole-house custom", labelZh: "别墅全屋定制" },
-  { id: "apartment-hotel", label: "Apartment & hotel projects", labelZh: "公寓和酒店项目" },
-  { id: "project-procurement", label: "Project materials procurement", labelZh: "工程材料采购" },
-  { id: "china-supply-chain", label: "One-stop China supply chain", labelZh: "一站式中国供应链" },
+  { id: "eu-us-trade", label: "EU & US building materials trade" },
+  { id: "villa-custom", label: "Villa whole-house custom" },
+  { id: "apartment-hotel", label: "Apartment & hotel projects" },
+  { id: "project-procurement", label: "Project materials procurement" },
+  { id: "china-supply-chain", label: "One-stop China supply chain" },
 ] as const;
 
 /** Hub feed combining core 15 + social + SEO RFQ + brand pillars */
 export const keywordStrategy = [
   ...coreKeywords.map((item) => ({
     phrase: item.phrase,
-    meaningZh: item.meaningZh,
     value: item.value,
     tier: item.tier,
     channel: item.channel,
@@ -659,7 +643,6 @@ export const keywordStrategy = [
   })),
   ...socialVisualKeywords.map((item) => ({
     phrase: item.phrase,
-    meaningZh: item.meaningZh,
     value: 5,
     tier: "traffic" as const,
     channel: "social" as const,
@@ -668,7 +651,6 @@ export const keywordStrategy = [
   })),
   ...seoProcurementKeywords.map((item) => ({
     phrase: item.phrase,
-    meaningZh: item.meaningZh,
     value: 5,
     tier: "intent" as const,
     channel: "seo" as const,
@@ -677,7 +659,6 @@ export const keywordStrategy = [
   })),
   {
     phrase: "SonaBuild",
-    meaningZh: "品牌正式名",
     value: 5,
     tier: "brand" as const,
     channel: "brand" as const,
@@ -686,7 +667,6 @@ export const keywordStrategy = [
   },
   {
     phrase: "Whole-House Building Materials & Project Solutions",
-    meaningZh: "全屋建材与工程解决方案",
     value: 5,
     tier: "brand" as const,
     channel: "brand" as const,
@@ -695,7 +675,6 @@ export const keywordStrategy = [
   },
   {
     phrase: "China Project Sourcing Partner",
-    meaningZh: "中国项目采购合作伙伴",
     value: 5,
     tier: "brand" as const,
     channel: "brand" as const,
@@ -774,7 +753,6 @@ export const quartziteSlabs = [
 export const signatureApplications = [
   {
     name: "Custom Kitchen Cabinets & Island",
-    nameZh: "定制橱柜与岛台",
     stone: "Wood millwork + stone top",
     trend: "Pinterest · Custom Cabinets",
     blurb:
@@ -786,7 +764,6 @@ export const signatureApplications = [
   },
   {
     name: "Waterfall Island",
-    nameZh: "瀑布式岛台",
     stone: "Taj Mahal / Super White",
     trend: "Pinterest · Kitchen Design",
     blurb:
@@ -798,7 +775,6 @@ export const signatureApplications = [
   },
   {
     name: "Full-Height Splash",
-    nameZh: "全高石材灶墙",
     stone: "Taj Mahal / Cristallo",
     trend: "Pinterest · Home Renovation",
     blurb:
@@ -810,7 +786,6 @@ export const signatureApplications = [
   },
   {
     name: "Book-Matched Feature Wall",
-    nameZh: "对纹石材背景墙",
     stone: "Patagonia / marble quartzite",
     trend: "Pinterest · Luxury Home Design",
     blurb:
@@ -822,7 +797,6 @@ export const signatureApplications = [
   },
   {
     name: "Primary Spa Wet Room",
-    nameZh: "主卧湿区整装",
     stone: "Sea Pearl / Mont Blanc",
     trend: "Pinterest · Dream Home",
     blurb:
@@ -834,7 +808,6 @@ export const signatureApplications = [
   },
   {
     name: "Courtyard & Pool Deck",
-    nameZh: "庭院与泳池铺装",
     stone: "Travertine / granite / sintered",
     trend: "Pinterest · Modern Villa",
     blurb:

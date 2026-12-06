@@ -1,57 +1,80 @@
+import Image from "next/image";
 import Link from "next/link";
 import { brandPillars, company } from "@/lib/site";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
+const plates = [
+  {
+    src: "/scenes/sona-hero-kitchen.jpg",
+    alt: "Quiet limestone kitchen with a full-height stone wall and a large island",
+  },
+  {
+    src: "/scenes/sona-project-sourcing.jpg",
+    alt: "China project sourcing consultation with materials and drawings",
+  },
+] as const;
+
 export function BrandPillars() {
   return (
-    <section
-      id="pillars"
-      className="scroll-mt-8 border-b border-border/70 bg-graphite py-20 text-mist md:py-28"
-    >
-      <div className="mx-auto max-w-6xl px-5 md:px-8">
-        <p className="text-sm tracking-[0.18em] text-[#cfc9c0] uppercase">
+    <section id="pillars" className="scroll-mt-8 border-b border-border/70">
+      <div className="mx-auto max-w-6xl px-6 pt-8 pb-4 md:px-10">
+        <p className="text-[0.7rem] tracking-[0.28em] text-bronze uppercase">
           Design purpose
         </p>
-        <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-3xl leading-tight md:text-5xl">
-          Built for Home Building Materials and China sourcing RFQs.
-        </h2>
-        <p className="mt-4 max-w-2xl text-mist/65 md:text-lg">
-          Whole House Customization for Dream Home and Modern Villa projects,
-          with a China Building Materials Supplier behind every enquiry.
-        </p>
-
-        <div className="mt-14 grid gap-10 md:grid-cols-2 md:gap-14">
-          {brandPillars.map((pillar, index) => (
-            <article key={pillar.id}>
-              <p className="font-[family-name:var(--font-display)] text-4xl text-[#cfc9c0]/50">
+      </div>
+      {brandPillars.map((pillar, index) => {
+        const plate = plates[index] ?? plates[0];
+        const imageFirst = index % 2 === 0;
+        return (
+          <article
+            key={pillar.id}
+            className="grid border-t border-border/70 lg:min-h-[78vh] lg:grid-cols-2"
+          >
+            <div
+              className={cn(
+                "relative min-h-[52vh]",
+                imageFirst ? "lg:order-1" : "lg:order-2",
+              )}
+            >
+              <Image
+                src={plate.src}
+                alt={plate.alt}
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </div>
+            <div
+              className={cn(
+                "flex flex-col justify-center bg-background px-6 py-16 md:px-14 md:py-20",
+                imageFirst ? "lg:order-2" : "lg:order-1",
+              )}
+            >
+              <p className="font-[family-name:var(--font-display)] text-5xl text-bronze">
                 0{index + 1}
               </p>
-              <h3 className="mt-4 text-2xl leading-snug md:text-3xl">
+              <h2 className="mt-6 max-w-xl font-[family-name:var(--font-display)] text-4xl leading-tight md:text-5xl">
                 {pillar.title}
-              </h3>
-              <p className="mt-2 text-xs tracking-[0.16em] text-[#cfc9c0]/70 uppercase">
-                {pillar.titleZh}
-              </p>
-              <p className="mt-4 max-w-md text-mist/70 leading-relaxed">
+              </h2>
+              <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground md:text-lg">
                 {pillar.body}
               </p>
-            </article>
-          ))}
-        </div>
-
-        <div className="mt-12 flex flex-wrap items-center gap-4">
-          <Link
-            href="/factory"
-            className={cn(
-              buttonVariants({ size: "lg" }),
-              "h-11 rounded-none bg-[#ebe8e2] px-6 text-[#1c1b19] hover:bg-[#ebe8e2]/90",
-            )}
-          >
-            Talk to a materials supplier
-          </Link>
-          <p className="text-sm text-mist/50">{company.legalName}</p>
-        </div>
+            </div>
+          </article>
+        );
+      })}
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-6 py-12 md:px-10">
+        <Link
+          href="/factory"
+          className={cn(
+            buttonVariants({ size: "lg" }),
+            "h-11 rounded-none bg-primary px-6 text-primary-foreground hover:bg-primary/90",
+          )}
+        >
+          Talk to a materials supplier
+        </Link>
+        <p className="text-sm text-muted-foreground">{company.legalName}</p>
       </div>
     </section>
   );
