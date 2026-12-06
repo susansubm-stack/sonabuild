@@ -6,18 +6,18 @@ import { cn } from "@/lib/utils";
 
 export function HomeHero() {
   return (
-    <section className="relative min-h-[100svh] overflow-hidden bg-ink text-mist">
+    <section className="relative min-h-[100svh] overflow-hidden bg-background text-foreground">
       <Image
         src="/scenes/pin-kitchen-design.jpg"
         alt="Pinterest Kitchen Design — custom cabinets, stone island, windows and doors"
         fill
         priority
-        className="animate-ken object-cover object-[center_42%] brightness-[0.88] contrast-[1.04] saturate-[0.92]"
+        className="animate-ken object-cover object-[center_42%] brightness-[0.98] saturate-[0.9]"
         sizes="100vw"
       />
 
-      <div className="absolute inset-0 bg-gradient-to-r from-ink/92 via-ink/58 to-ink/28" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink/72 via-transparent to-ink/50" />
+      <div className="absolute inset-0 bg-gradient-to-r from-mist/93 via-linen/70 to-mist/30" />
+      <div className="absolute inset-0 bg-gradient-to-b from-mist/78 via-transparent to-linen/40" />
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.22] mix-blend-soft-light"
         style={{
@@ -29,25 +29,25 @@ export function HomeHero() {
       <div className="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-end px-5 pb-16 pt-28 md:justify-center md:pb-24 md:pt-32 md:px-8">
         <div className="max-w-3xl">
           <div className="animate-rise">
-            <BrandLogo tone="dark" size="hero" />
+            <BrandLogo tone="light" size="hero" />
           </div>
 
-          <p className="animate-rise mt-6 text-[0.65rem] tracking-[0.28em] text-linen uppercase md:text-[0.7rem]">
+          <p className="animate-rise mt-6 text-[0.65rem] tracking-[0.28em] text-bronze uppercase md:text-[0.7rem]">
             {site.formalName}
-            <span className="mx-2 text-linen/55">·</span>
+            <span className="mx-2 text-bronze/45">·</span>
             {site.tagline}
           </p>
 
-          <span className="animate-draw mt-6 block h-px w-20 origin-left bg-linen/80" />
+          <span className="animate-draw mt-6 block h-px w-20 origin-left bg-bronze/55" />
 
-          <h1 className="animate-rise-delay-1 mt-8 max-w-3xl font-[family-name:var(--font-display)] text-3xl leading-[1.15] font-normal tracking-tight text-mist sm:text-4xl md:text-5xl lg:text-[3.25rem]">
+          <h1 className="animate-rise-delay-1 mt-8 max-w-3xl font-[family-name:var(--font-display)] text-3xl leading-[1.15] font-normal tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-[3.25rem]">
             Whole-House Building Materials
             <br className="hidden sm:block" />
             &amp; Project Solutions
           </h1>
 
-          <p className="animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed font-light text-mist/85 md:text-lg">
-            <span className="text-mist">{site.taglineSecondary}</span>
+          <p className="animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed font-light text-foreground/80 md:text-lg">
+            <span className="text-foreground">{site.taglineSecondary}</span>
             {" — "}
             FOSHAN CIJI TECHNOLOGY CO., LTD sources and delivers coordinated
             materials from China so your residential or development project
@@ -59,7 +59,7 @@ export function HomeHero() {
               href="#enquiry"
               className={cn(
                 buttonVariants({ size: "lg" }),
-                "h-12 rounded-none bg-mist px-8 text-ink hover:bg-mist/90",
+                "h-12 rounded-none bg-primary px-8 text-primary-foreground hover:bg-primary/90",
               )}
             >
               Start a project brief
@@ -68,7 +68,7 @@ export function HomeHero() {
               href="#pillars"
               className={cn(
                 buttonVariants({ variant: "outline", size: "lg" }),
-                "h-12 rounded-none border-mist/45 bg-transparent px-8 text-mist hover:bg-mist/10",
+                "h-12 rounded-none border-foreground/25 bg-transparent px-8 text-foreground hover:bg-foreground/5",
               )}
             >
               Our dual pillars
@@ -76,7 +76,7 @@ export function HomeHero() {
           </div>
         </div>
 
-        <p className="animate-rise-delay-3 mt-16 hidden text-[0.65rem] tracking-[0.28em] text-mist/75 uppercase md:block">
+        <p className="animate-rise-delay-3 mt-16 hidden text-[0.65rem] tracking-[0.28em] text-foreground/55 uppercase md:block">
           Scroll
         </p>
       </div>

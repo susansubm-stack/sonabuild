@@ -57,23 +57,22 @@
 }
 
 :root {
-  /* Quiet macaron — dusty sage, dusty rose, cream, warm taupe, powder lilac.
-     Dark values stay deep enough for cream type; rose and taupe stay dark
-     enough for small text on cream. */
+  /* Quiet macaron — cream, dusty rose, warm taupe, powder lilac.
+     The homepage hero stays light. Bands use rose, not black or sage green. */
   --background: #efe7de;
   --foreground: #3a332e;
   --mist: #f7f2eb;
   --linen: #e8d4c8;
   --stone: #8a786e;
   --ink: #2e2723;
-  --graphite: #455249;
+  --graphite: #5e4d47;
   --bronze: #7a4a46;
   --lilac: #d9d2e2;
   --card: #f7f2eb;
   --card-foreground: #3a332e;
   --popover: #f7f2eb;
   --popover-foreground: #3a332e;
-  --primary: #3e4a43;
+  --primary: #6a403c;
   --primary-foreground: #f7f2eb;
   --secondary: #e7d6cc;
   --secondary-foreground: #3a332e;
@@ -85,7 +84,7 @@
   --border: #d2c2b6;
   --input: #8f7d75;
   --ring: #7a4a46;
-  --chart-1: #3e4a43;
+  --chart-1: #6a403c;
   --chart-2: #7a4a46;
   --chart-3: #8a786e;
   --chart-4: #6a6270;
@@ -93,7 +92,7 @@
   --radius: 0.15rem;
   --sidebar: #f7f2eb;
   --sidebar-foreground: #3a332e;
-  --sidebar-primary: #3e4a43;
+  --sidebar-primary: #6a403c;
   --sidebar-primary-foreground: #f7f2eb;
   --sidebar-accent: #e4dce8;
   --sidebar-accent-foreground: #3a332e;

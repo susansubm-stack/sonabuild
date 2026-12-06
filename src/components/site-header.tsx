@@ -14,13 +14,13 @@ export function SiteHeader() {
   return (
     <header className="absolute inset-x-0 top-0 z-20">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 md:px-8">
-        <BrandLogo tone="dark" size="sm" />
+        <BrandLogo tone="light" size="sm" />
         <nav className="hidden items-center gap-8 lg:flex">
           {links.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-[0.7rem] tracking-[0.22em] text-mist/85 uppercase transition-colors hover:text-mist"
+              className="text-[0.7rem] tracking-[0.22em] text-foreground/75 uppercase transition-colors hover:text-foreground"
             >
               {link.label}
             </Link>
@@ -30,7 +30,7 @@ export function SiteHeader() {
           href="/#enquiry"
           className={cn(
             buttonVariants({ size: "sm" }),
-            "h-9 rounded-none border border-mist/45 bg-transparent px-4 text-[0.7rem] tracking-[0.16em] text-mist uppercase hover:bg-mist/10",
+            "h-9 rounded-none border border-foreground/25 bg-transparent px-4 text-[0.7rem] tracking-[0.16em] text-foreground uppercase hover:bg-foreground/5",
           )}
         >
           Project brief
