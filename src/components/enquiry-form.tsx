@@ -58,7 +58,7 @@ export function EnquiryForm() {
             id="name"
             name="name"
             required
-            placeholder="Alex Morgan"
+            placeholder="Your name"
             autoComplete="name"
             className="h-11 bg-mist/80"
           />
@@ -70,7 +70,7 @@ export function EnquiryForm() {
             name="email"
             type="email"
             required
-            placeholder="alex@studio.com"
+            placeholder="Your email"
             autoComplete="email"
             className="h-11 bg-mist/80"
           />
@@ -83,7 +83,7 @@ export function EnquiryForm() {
           <Input
             id="phone"
             name="phone"
-            placeholder="+1 310 555 0199"
+            placeholder="Your phone or WhatsApp"
             autoComplete="tel"
             className="h-11 bg-mist/80"
           />
