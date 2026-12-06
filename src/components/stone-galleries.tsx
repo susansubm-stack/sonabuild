@@ -21,7 +21,7 @@ export function QuartziteGallery({
           Quartzite collection
         </p>
         <h2 className="mt-3 max-w-3xl text-3xl leading-tight md:text-5xl">
-          Distinct looks for kitchens, baths, and living packages — no repeated stock.
+          Quartzite for kitchens, baths, and walls.
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground md:text-lg">
           Taj Mahal, Super White, Cristallo, and more — shown in greige,

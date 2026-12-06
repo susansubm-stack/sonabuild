@@ -34,12 +34,12 @@ export const brandPillars = [
   {
     id: "whole-house",
     title: "Whole-House Building Materials & Project Solutions",
-    body: "Home Building Materials and Construction Materials planned together — Kitchen Cabinets, Custom Cabinets, Windows and Doors, stone, and finishes for Whole House Customization and Luxury Home Design projects.",
+    body: "Stone, cabinets, and the finishes around them, planned together for one house — kitchen, bath, living room, and the court outside.",
   },
   {
     id: "china-sourcing",
     title: "China Project Sourcing Partner",
-    body: "China Building Materials Supplier and Building Materials Sourcing China under SonaBuild — Custom Cabinet Manufacturer coordination, Wholesale Building Materials lots, photo approval, QC, and export.",
+    body: "We source the work in China, send photos before cutting, check the pieces, and pack them for export. One company stays responsible.",
   },
 ] as const;
 
@@ -191,18 +191,16 @@ export const factoryPartner = {
     {
       title: "CNC cutting floor",
       body: "Precision cutting for kitchen countertops, vanities, and custom residential formats.",
-      image:
-        "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1600&q=80",
-      alt: "Industrial CNC fabrication floor",
-      note: "Process reference",
+      image: "/factory/channels-cover-2026-05-24.jpg",
+      alt: "Stone pieces on the shop floor",
+      note: "Shop floor",
     },
     {
       title: "Residential QC & packing",
       body: "Flatness, gloss, and edge checks before export crates for home projects.",
-      image:
-        "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1600&q=80",
-      alt: "Warehouse staging for outbound shipments",
-      note: "Process reference",
+      image: "/factory/channels-cover-2026-05-24.jpg",
+      alt: "Labeled stone before packing",
+      note: "Before packing",
     },
   ],
 } as const;
@@ -416,36 +414,32 @@ export const collections = [
   {
     id: "countertops",
     href: "/kitchen-countertops",
-    title: "Kitchen Cabinets & Islands",
-    blurb:
-      "Custom Cabinets, stone islands, and Windows and Doors — Kitchen Design for Whole House Customization.",
+    title: "Kitchens",
+    blurb: "Cabinets, islands, and the stone on top.",
     image: "/scenes/pin-custom-cabinets.jpg",
     alt: "Pinterest Custom Cabinets and Kitchen Design millwork",
   },
   {
     id: "bath",
     href: "/bathroom-vanities",
-    title: "Spa Baths",
-    blurb:
-      "Home Renovation wet rooms and vanities — stone baths for Luxury Home Design suites.",
+    title: "Bathrooms",
+    blurb: "Vanities, tubs, showers, and the stone around them.",
     image: "/scenes/pin-spa-renovation.jpg",
     alt: "Pinterest spa bathroom Home Renovation scene",
   },
   {
     id: "living",
     href: "/luxury-estate-stone",
-    title: "Fireplace & Walls",
-    blurb:
-      "Dream Home living rooms with stone fireplaces and Interior Design feature walls.",
+    title: "Living rooms",
+    blurb: "Fireplaces and stone walls.",
     image: "/scenes/pin-fireplace-wall.jpg",
     alt: "Pinterest Luxury Home Design fireplace wall",
   },
   {
     id: "courtyard",
     href: "/courtyard-patio-stone",
-    title: "Courtyard Living",
-    blurb:
-      "Modern Villa outdoor living — paving that continues kitchen stone through Windows and Doors.",
+    title: "Courtyards",
+    blurb: "Paving and steps that continue the indoor stone.",
     image: "/scenes/pin-courtyard-living.jpg",
     alt: "Pinterest Modern Villa courtyard living",
   },

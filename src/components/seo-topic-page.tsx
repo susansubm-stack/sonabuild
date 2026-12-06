@@ -109,7 +109,7 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
           <section className="py-16 md:py-24">
             <div className="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-[1.1fr_0.9fr] md:px-8">
               <div>
-                <h2 className="text-3xl md:text-4xl">What this package includes</h2>
+                <h2 className="text-3xl md:text-4xl">Included</h2>
                 <ul className="mt-8 space-y-4">
                   {page.bullets.map((bullet) => (
                     <li key={bullet} className="flex gap-3">
@@ -119,22 +119,13 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
                   ))}
                 </ul>
                 <p className="mt-8 text-muted-foreground">
-                  Searching for{" "}
-                  {page.keywords.slice(0, 3).map((keyword, index) => (
-                    <span key={keyword}>
-                      {index > 0 ? ", " : ""}
-                      <strong className="font-medium text-foreground">
-                        {keyword}
-                      </strong>
-                    </span>
-                  ))}
-                  ? Share drawings or photos and we will return a material
-                  proposal with slab options for residential installs worldwide.
+                  Send drawings or photos. We reply with stone options for the
+                  house.
                 </p>
               </div>
               <aside className="border border-border/80 bg-mist/60 p-6 md:p-8">
                 <p className="text-sm tracking-[0.14em] text-bronze uppercase">
-                  Related searches
+                  Other rooms
                 </p>
                 <ul className="mt-5 space-y-3">
                   {related.map((item) => (

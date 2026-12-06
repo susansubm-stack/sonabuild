@@ -4,7 +4,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 const links = [
-  { href: "/#pillars", label: "Pillars" },
+  { href: "/#services", label: "What we do" },
   { href: "/kitchen-countertops", label: "Materials" },
   { href: "/factory", label: "China Sourcing" },
   { href: "/#enquiry", label: "Enquiry" },
