@@ -20,10 +20,6 @@ export function SiteFooter() {
             Coordinated whole-house materials and China project sourcing —
             stone programs for kitchens, baths, living spaces, and exteriors.
           </p>
-          <p className="mt-4 text-xs text-muted-foreground">
-            中文：{site.nameZh} / {site.nameZhAlt} · {site.taglineZh} ·{" "}
-            {site.taglineSecondaryZh}
-          </p>
           <p className="mt-6 text-xs leading-relaxed text-muted-foreground">
             Operated by{" "}
             <span className="text-foreground">{company.legalName}</span>

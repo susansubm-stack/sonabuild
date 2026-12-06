@@ -35,7 +35,7 @@ export function HomeHero() {
           <p className="animate-rise mt-6 text-[0.65rem] tracking-[0.28em] text-linen uppercase md:text-[0.7rem]">
             {site.formalName}
             <span className="mx-2 text-linen/55">·</span>
-            {site.taglineZh}
+            {site.tagline}
           </p>
 
           <span className="animate-draw mt-6 block h-px w-20 origin-left bg-linen/80" />

@@ -30,9 +30,6 @@ export function BrandPillars() {
               <h3 className="mt-4 text-2xl leading-snug md:text-3xl">
                 {pillar.title}
               </h3>
-              <p className="mt-2 text-xs tracking-[0.16em] text-linen uppercase">
-                {pillar.titleZh}
-              </p>
               <p className="mt-4 max-w-md text-mist/85 leading-relaxed">
                 {pillar.body}
               </p>

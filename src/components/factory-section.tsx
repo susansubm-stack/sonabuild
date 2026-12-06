@@ -26,9 +26,6 @@ export function FactorySection({
             <p className="mt-1 text-sm text-muted-foreground">
               {site.tagline}
             </p>
-            <p className="mt-1 text-sm text-muted-foreground">
-              {site.nameZh} / {site.nameZhAlt} · {site.taglineSecondaryZh}
-            </p>
           <p className="mt-4 text-muted-foreground md:text-lg">
             {company.summary}
           </p>
@@ -91,7 +88,7 @@ export function FactorySection({
               all customer-facing export and QC are under{" "}
               <span className="text-foreground">{company.legalName}</span>.
               Registered partner reference on file: {factoryPartner.nameEn} (
-              {factoryPartner.brandZh}) — Nan&apos;an area, for capacity only.
+              {factoryPartner.brand}) — Nan&apos;an area, for capacity only.
             </p>
           </aside>
         ) : null}

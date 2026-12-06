@@ -27,7 +27,7 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
       provider: {
         "@type": "Organization",
         name: company.legalName,
-        alternateName: [site.formalName, site.name, site.nameZh],
+        alternateName: [site.formalName, site.name],
         email: site.email,
         telephone: site.phoneTel,
       },
