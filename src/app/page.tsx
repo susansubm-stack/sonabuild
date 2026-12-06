@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ContactChatButtons } from "@/components/contact-chat-buttons";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { BrandPillars } from "@/components/brand-pillars";
-import { HomeHero } from "@/components/home-hero";
+import { HomeHero, LookSwitcher, parseHomeLook } from "@/components/home-hero";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SignatureStoneGallery } from "@/components/signature-stone-gallery";
@@ -22,13 +22,20 @@ import {
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-export default function HomePage() {
+export default async function HomePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ look?: string | string[] }>;
+}) {
+  const look = parseHomeLook((await searchParams).look);
+
   return (
     <>
-      <SiteHeader />
+      <SiteHeader look={look} />
+      <LookSwitcher look={look} />
 
       <main className="flex-1">
-        <HomeHero />
+        <HomeHero look={look} />
 
         <BrandPillars />
 
@@ -262,27 +269,27 @@ export default function HomePage() {
         {/* Enquiry */}
         <section
           id="enquiry"
-          className="scroll-mt-8 border-t border-border/70 bg-ink py-20 text-mist md:py-28"
+          className="scroll-mt-8 border-t border-border/70 bg-mist/50 py-20 text-foreground md:py-28"
         >
           <div className="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-[0.9fr_1.1fr] md:px-8">
             <div>
-              <p className="text-sm tracking-[0.18em] text-linen uppercase">
+              <p className="text-sm tracking-[0.18em] text-bronze uppercase">
                 Enquiry
               </p>
               <h2 className="mt-3 text-3xl leading-tight md:text-5xl">
                 Request Building Materials Sourcing from China.
               </h2>
-              <p className="mt-4 text-mist/85 md:text-lg">
+              <p className="mt-4 text-muted-foreground md:text-lg">
                 Tell us Home Renovation, Kitchen Cabinets, Windows and Doors,
                 or wholesale project scope — we return a China Building
                 Materials Supplier proposal.
               </p>
-              <div className="mt-10 space-y-4 text-sm text-mist/90">
+              <div className="mt-10 space-y-4 text-sm text-foreground/85">
                 <ContactChatButtons />
                 <p>
                   Email{" "}
                   <a
-                    className="text-mist underline decoration-linen/80 underline-offset-4"
+                    className="text-foreground underline decoration-bronze/40 underline-offset-4"
                     href={`mailto:${site.email}`}
                   >
                     {site.email}
@@ -291,17 +298,17 @@ export default function HomePage() {
                 <p>
                   Phone{" "}
                   <a
-                    className="text-mist underline decoration-linen/80 underline-offset-4"
+                    className="text-foreground underline decoration-bronze/40 underline-offset-4"
                     href={`tel:${site.phoneTel}`}
                   >
                     {site.phoneDisplay}
                   </a>
                 </p>
                 <p>{site.companyLegalName}</p>
-                <p className="text-mist/80">{site.location}</p>
+                <p className="text-muted-foreground">{site.location}</p>
               </div>
             </div>
-            <div className="rounded-sm bg-mist p-6 text-foreground md:p-8">
+            <div className="rounded-sm border border-border/80 bg-background p-6 text-foreground md:p-8">
               <EnquiryForm />
             </div>
           </div>

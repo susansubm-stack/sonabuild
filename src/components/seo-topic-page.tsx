@@ -60,26 +60,26 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
       <JsonLd data={jsonLd} />
       <PageHeader />
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-ink text-mist">
+        <section className="relative overflow-hidden bg-background text-foreground">
           <div className="absolute inset-0">
             <Image
               src={page.image}
               alt={page.imageAlt}
               fill
               priority
-              className="object-cover opacity-55"
+              className="object-cover"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/35" />
+            <div className="absolute inset-0 bg-gradient-to-r from-mist from-0% via-mist/88 via-[36%] to-transparent to-[70%]" />
           </div>
           <div className="relative mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-            <p className="text-sm tracking-[0.18em] text-linen uppercase">
+            <p className="text-sm tracking-[0.18em] text-bronze uppercase">
               {site.formalName} · {site.taglineSecondary}
             </p>
-            <h1 className="mt-4 max-w-3xl font-[family-name:var(--font-display)] text-4xl leading-tight md:text-6xl">
+            <h1 className="mt-4 max-w-xl font-[family-name:var(--font-display)] text-4xl leading-tight md:text-6xl">
               {page.h1}
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-mist/90 md:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-foreground/80 md:text-lg">
               {page.intro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -87,7 +87,7 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
                 href="/#enquiry"
                 className={cn(
                   buttonVariants({ size: "lg" }),
-                  "h-11 bg-mist px-6 text-ink hover:bg-mist/90",
+                  "h-11 bg-primary px-6 text-primary-foreground hover:bg-primary/90",
                 )}
               >
                 Request material proposal
@@ -96,7 +96,7 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
                 href="/#materials"
                 className={cn(
                   buttonVariants({ variant: "outline", size: "lg" }),
-                  "h-11 border-mist/40 bg-transparent px-6 text-mist hover:bg-mist/10 hover:text-mist",
+                  "h-11 border-foreground/25 bg-background/70 px-6 text-foreground hover:bg-background",
                 )}
               >
                 Compare stone types

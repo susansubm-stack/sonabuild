@@ -7,13 +7,13 @@ export function BrandPillars() {
   return (
     <section
       id="pillars"
-      className="scroll-mt-8 border-b border-border/70 bg-secondary py-20 text-foreground md:py-28"
+      className="scroll-mt-8 border-b border-border/70 bg-background py-24 text-foreground md:py-36"
     >
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <p className="text-sm tracking-[0.18em] text-bronze uppercase">
           Design purpose
         </p>
-        <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-3xl leading-tight md:text-5xl">
+        <h2 className="mt-4 max-w-4xl font-[family-name:var(--font-display)] text-4xl leading-tight md:text-6xl">
           Built for Home Building Materials and China sourcing RFQs.
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground md:text-lg">
