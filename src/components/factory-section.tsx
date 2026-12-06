@@ -1,19 +1,15 @@
 import Link from "next/link";
 import { ContactChatButtons } from "@/components/contact-chat-buttons";
-import { company, factoryPartner, site } from "@/lib/site";
+import { company, site } from "@/lib/site";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-export function FactorySection({
-  showPartnerFootnote = true,
-}: {
-  showPartnerFootnote?: boolean;
-}) {
+export function FactorySection() {
   return (
     <section id="export" className="scroll-mt-8 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <p className="text-sm tracking-[0.18em] text-bronze uppercase">
-          Building Materials Supplier China
+          China sourcing
         </p>
 
         <div className="mt-6 max-w-3xl">
@@ -64,7 +60,7 @@ export function FactorySection({
         </div>
 
         <div className="mt-14">
-          <h3 className="text-2xl md:text-3xl">Building Materials Sourcing China</h3>
+          <h3 className="text-2xl md:text-3xl">How a project is handled</h3>
           <ul className="mt-6 grid gap-8 sm:grid-cols-2">
             {company.capabilities.map((item) => (
               <li key={item.title}>
@@ -76,22 +72,6 @@ export function FactorySection({
             ))}
           </ul>
         </div>
-
-        {showPartnerFootnote ? (
-          <aside className="mt-14 rounded-sm border border-border/70 bg-mist/40 p-6 text-sm text-muted-foreground md:p-8">
-            <p className="text-xs tracking-[0.14em] text-foreground/70 uppercase">
-              Supply note (not primary branding)
-            </p>
-            <p className="mt-3 max-w-3xl leading-relaxed">
-              Selected cutting capacity in China&apos;s stone clusters may support
-              CIJI-managed lots. Partner workshops are not featured on this site;
-              all customer-facing export and QC are under{" "}
-              <span className="text-foreground">{company.legalName}</span>.
-              Registered partner reference on file: {factoryPartner.nameEn} (
-              {factoryPartner.brand}) — Nan&apos;an area, for capacity only.
-            </p>
-          </aside>
-        ) : null}
 
         <div className="mt-10">
           <Link

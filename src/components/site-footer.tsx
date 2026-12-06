@@ -47,10 +47,10 @@ export function SiteFooter() {
           <ul className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
             <li>
               <Link
-                href="/#pillars"
+                href="/#services"
                 className="text-foreground/80 transition-colors hover:text-bronze"
               >
-                Dual pillars
+                What we do
               </Link>
             </li>
             {explorePages.map((page) => (

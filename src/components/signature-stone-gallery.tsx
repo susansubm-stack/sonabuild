@@ -20,14 +20,13 @@ export function SignatureStoneGallery({
     >
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <p className="text-sm tracking-[0.18em] text-bronze uppercase">
-          Pinterest-ready rooms · project packages
+          Rooms
         </p>
         <h2 className="mt-3 max-w-3xl text-3xl leading-tight md:text-5xl">
-          Villa kitchens, baths, and living rooms clients save — and we fabricate.
+          Kitchens, baths, and living rooms we cut stone for.
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground md:text-lg">
-          Whole-house building materials scenes for social boards and China
-          sourcing packages: cabinets, stone, baths, and outdoor living.
+          Cabinets, stone, baths, and the court outside, planned as one house.
         </p>
 
         <div className="mt-12 grid gap-10 md:grid-cols-2">

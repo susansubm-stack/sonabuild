@@ -58,7 +58,7 @@ export function EnquiryForm() {
             id="name"
             name="name"
             required
-            placeholder="Alex Morgan"
+            placeholder="Your name"
             autoComplete="name"
             className="h-11 bg-mist/80"
           />
@@ -70,7 +70,7 @@ export function EnquiryForm() {
             name="email"
             type="email"
             required
-            placeholder="alex@studio.com"
+            placeholder="Your email"
             autoComplete="email"
             className="h-11 bg-mist/80"
           />
@@ -83,7 +83,7 @@ export function EnquiryForm() {
           <Input
             id="phone"
             name="phone"
-            placeholder="+1 310 555 0199"
+            placeholder="Your phone or WhatsApp"
             autoComplete="tel"
             className="h-11 bg-mist/80"
           />
@@ -100,76 +100,12 @@ export function EnquiryForm() {
             <option value="" disabled>
               Select one
             </option>
-            <option value="Building Materials Supplier RFQ">
-              Building Materials Supplier RFQ
-            </option>
-            <option value="China Building Materials Supplier">
-              China Building Materials Supplier
-            </option>
-            <option value="Building Materials Sourcing">
-              Building Materials Sourcing
-            </option>
-            <option value="Home Renovation package">
-              Home Renovation package
-            </option>
-            <option value="Kitchen Cabinets / Custom Cabinets">
-              Kitchen Cabinets / Custom Cabinets
-            </option>
-            <option value="Windows and Doors">
-              Windows and Doors
-            </option>
-            <option value="EU / US building materials trade">
-              EU / US building materials trade
-            </option>
-            <option value="Villa whole-house custom">
-              Villa whole-house custom
-            </option>
-            <option value="Apartment project materials">
-              Apartment project materials
-            </option>
-            <option value="Hotel / FF&E project materials">
-              Hotel / FF&E project materials
-            </option>
-            <option value="Project materials procurement">
-              Project materials procurement
-            </option>
-            <option value="One-stop China supply chain">
-              One-stop China supply chain
-            </option>
-            <option value="Whole-house building materials program">
-              Whole-house building materials program
-            </option>
-            <option value="China project sourcing partnership">
-              China project sourcing partnership
-            </option>
-            <option value="RH-style greige kitchen">
-              Kitchen / island package
-            </option>
-            <option value="Kitchen countertops / island">
-              Kitchen countertops / island
-            </option>
-            <option value="Limestone fireplace surround">
-              Limestone fireplace surround
-            </option>
-            <option value="Waterfall island">Waterfall island</option>
-            <option value="Bath vanities & wet rooms">
-              Bath vanities & wet rooms
-            </option>
-            <option value="Feature wall / fireplace">
-              Feature wall / fireplace
-            </option>
-            <option value="Courtyard patio paving">
-              Courtyard patio paving
-            </option>
-            <option value="Whole-home stone package">
-              Whole-home stone package
-            </option>
-            <option value="Luxury estate / mansion package">
-              Luxury estate / mansion package
-            </option>
-            <option value="Quartzite slab selection">
-              Quartzite slab selection
-            </option>
+            <option value="Kitchen">Kitchen</option>
+            <option value="Bathroom">Bathroom</option>
+            <option value="Living room">Living room</option>
+            <option value="Courtyard">Courtyard</option>
+            <option value="Whole house">Whole house</option>
+            <option value="Apartment or hotel">Apartment or hotel</option>
           </select>
         </div>
       </div>
@@ -193,7 +129,6 @@ export function EnquiryForm() {
           <option value="Quartzite — Patagonia">Quartzite — Patagonia</option>
           <option value="Quartzite — Super White">Quartzite — Super White</option>
           <option value="Quartzite — other">Quartzite — other / advise me</option>
-          <option value="Travertine">Travertine</option>
           <option value="Sintered stone">Sintered stone</option>
         </select>
       </div>

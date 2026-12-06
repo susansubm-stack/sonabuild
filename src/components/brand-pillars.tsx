@@ -17,10 +17,10 @@ const plates = [
 
 export function BrandPillars() {
   return (
-    <section id="pillars" className="scroll-mt-8 border-b border-border/70">
+    <section id="services" className="scroll-mt-8 border-b border-border/70">
       <div className="mx-auto max-w-6xl px-6 pt-8 pb-4 md:px-10">
         <p className="text-[0.7rem] tracking-[0.28em] text-bronze uppercase">
-          Design purpose
+          What we do
         </p>
       </div>
       {brandPillars.map((pillar, index) => {

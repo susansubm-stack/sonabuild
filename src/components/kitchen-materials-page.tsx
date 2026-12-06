@@ -113,7 +113,7 @@ export function KitchenMaterialsPage({ page }: { page: KitchenPage }) {
           <div className="mx-auto grid max-w-6xl gap-16 px-6 py-20 md:grid-cols-[0.8fr_1.2fr] md:px-10 md:py-28">
             <div>
               <h2 className="font-[family-name:var(--font-display)] text-4xl leading-tight md:text-5xl">
-                What this package includes
+                The kitchen package
               </h2>
               <p className="mt-6 text-muted-foreground">
                 Searching for{" "}

@@ -47,13 +47,13 @@ export function HomeHero() {
             Start a project brief
           </a>
           <a
-            href="#pillars"
+            href="#services"
             className={cn(
               buttonVariants({ variant: "outline", size: "lg" }),
               "h-12 rounded-none border-foreground/25 bg-transparent px-8 text-foreground hover:bg-foreground/5",
             )}
           >
-            Our dual pillars
+            What we do
           </a>
         </div>
       </div>
