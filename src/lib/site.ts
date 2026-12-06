@@ -51,7 +51,7 @@ export const site = {
   taglineSecondary: "China Project Sourcing Partner",
   logo: "/brand/sona-logo-light.jpg",
   description:
-    "SonaBuild (SONABUILD) is a Building Materials Supplier China and Construction Materials Supplier for Home Renovation, Kitchen Cabinets, Custom Cabinets, Windows and Doors, Whole House Customization, Wholesale Building Materials, and Building Materials Sourcing China.",
+    "SonaBuild sources stone and finishes from China for houses: kitchens, baths, living rooms, and courtyards. Operated by FOSHAN CIJI TECHNOLOGY CO., LTD.",
   email: "sona@sonabuild.com.cn",
   phoneDisplay: "0086-13380528056",
   phoneTel: "+8613380528056",
@@ -213,7 +213,7 @@ export const seoPages = [
     metaTitle: "Kitchen Cabinets & Custom Countertops",
     description:
       "American natural kitchen stone — honed limestone, soft quartzite, and marble islands with waterfall edges in an RH-inspired greige palette.",
-    h1: "Kitchen stone within whole-house project solutions",
+    h1: "Kitchen stone",
     intro:
       "SonaBuild fabricates kitchen islands and perimeter tops for residences that favor quiet, natural stone — limestone, quartzite, marble, and granite in honed or leathered finishes.",
     image: "/scenes/pin-kitchen-design.jpg",
@@ -238,9 +238,9 @@ export const seoPages = [
     metaTitle: "Custom Bathroom Vanity Tops & Wet-Room Stone",
     description:
       "Custom bathroom vanity tops and wet-room stone for primary suites — quartz, marble, and quartzite with basin cutouts and moisture-ready finishes.",
-    h1: "Bathroom vanity tops for luxury homes",
+    h1: "Bathrooms",
     intro:
-      "Primary baths need quiet luxury that stands up to water. We cut vanity tops, shower panels, and spa benches coordinated to your residential drawings.",
+      "Vanity tops, shower walls, and benches, cut to the drawings.",
     image: "/scenes/pin-vanity-suite.jpg",
     imageAlt: "Primary suite vanity for Home Renovation baths",
     bullets: [
@@ -263,9 +263,9 @@ export const seoPages = [
     metaTitle: "Courtyard Patio Stone & Outdoor Living",
     description:
       "Exterior-ready courtyard and patio stone — granite, travertine, and textured sintered paving that continues indoor stone language outdoors.",
-    h1: "Courtyard and patio stone for luxury homes",
+    h1: "Courtyard stone",
     intro:
-      "Indoor–outdoor living needs stone that matches the kitchen and living rooms. SonaBuild supplies paving, steps, and seating walls for residential terraces.",
+      "Paving, steps, and low walls in the same stone as the rooms inside.",
     image: "/scenes/pin-courtyard-living.jpg",
     imageAlt: "Modern Villa courtyard with stone paving and doors",
     bullets: [
@@ -288,9 +288,9 @@ export const seoPages = [
     metaTitle: "Marble, Granite, Quartz & Quartzite for Homes",
     description:
       "Compare marble, granite, quartz, and quartzite for residential kitchens, baths, and living spaces — with finish and use guidance.",
-    h1: "Marble, granite, quartz, and quartzite for homes",
+    h1: "Which stone",
     intro:
-      "Homeowners and designers comparing materials need clear residential use cases. This guide matches each stone to kitchens, baths, living rooms, and courtyards.",
+      "Marble, granite, quartz, and quartzite, and where each one belongs in a house.",
     image: "/scenes/pin-fireplace-wall.jpg",
     imageAlt: "Luxury Home Design fireplace stone wall",
     bullets: [
@@ -313,9 +313,9 @@ export const seoPages = [
     metaTitle: "Quartzite Slabs for Luxury Homes",
     description:
       "Premium quartzite for residential projects — Taj Mahal, Cristallo, Patagonia, Super White, and more for islands, vanities, and walls.",
-    h1: "Quartzite slabs for luxury residences",
+    h1: "Quartzite",
     intro:
-      "Quartzite delivers marble-like drama with higher hardness for busy kitchens and spa baths. Explore SonaBuild quartzite looks with residential application imagery.",
+      "Taj Mahal, Cristallo, Patagonia, and Super White. Slab photos go out before any cutting.",
     image: "/scenes/pin-bright-quartzite-kitchen.jpg",
     imageAlt: "Bright quartzite kitchen for Dream Home boards",
     bullets: [
@@ -338,9 +338,9 @@ export const seoPages = [
     metaTitle: "Signature Rooms for Whole-House Project Solutions",
     description:
       "RH-inspired residential stone scenes: greige islands, waterfall tops, limestone fireplaces, spa wet rooms, and travertine courtyards.",
-    h1: "Signature rooms for whole-house material programs",
+    h1: "Rooms",
     intro:
-      "From design boards to villa schedules, clients save greige islands, limestone fireplaces, and spa wet rooms. SonaBuild maps those scenes to China-sourced project packages.",
+      "Kitchens, fireplaces, baths, and courtyards, specified in the same stone.",
     image: "/scenes/pin-modern-villa-living.jpg",
     imageAlt: "Modern Villa living room Luxury Home Design scene",
     bullets: [
@@ -363,9 +363,9 @@ export const seoPages = [
     metaTitle: "Luxury Estate & Villa Stone Packages",
     description:
       "Whole-home stone for villas and estates — foyers, stairs, kitchens, spas, feature walls, and courtyards in marble and quartzite.",
-    h1: "Luxury estate stone packages",
+    h1: "The whole house",
     intro:
-      "Estate projects need stone that reads as architecture. SonaBuild coordinates foyer floors, stair cladding, kitchen islands, primary spas, and courtyard paving as one residential package.",
+      "Foyer, stairs, kitchen, bath, and courtyard, specified together.",
     image: "/scenes/pin-villa-exterior.jpg",
     imageAlt: "Modern Villa exterior with Windows and Doors",
     bullets: [
@@ -388,9 +388,9 @@ export const seoPages = [
     metaTitle: "Building Materials Supplier China | SonaBuild",
     description:
       "FOSHAN CIJI TECHNOLOGY CO., LTD fabricates high-end residential stone — countertops, vanities, walls, and paving with CAD and export QC.",
-    h1: "Residential stone fabrication & QC",
+    h1: "Cutting and checking",
     intro:
-      "SonaBuild is a Building Materials Supplier China and Construction Materials Supplier operated by FOSHAN CIJI TECHNOLOGY CO., LTD — Building Materials Sourcing China, Wholesale Building Materials, Custom Cabinet Manufacturer coordination, CAD, QC, and export.",
+      "FOSHAN CIJI TECHNOLOGY CO., LTD cuts residential stone in China: countertops, vanities, walls, and paving. Drawings are checked, then the crates leave.",
     image: "/scenes/sona-project-sourcing.jpg",
     imageAlt: "Building Materials Sourcing China project consultation",
     bullets: [
@@ -748,9 +748,8 @@ export const signatureApplications = [
   {
     name: "Custom Kitchen Cabinets & Island",
     stone: "Wood millwork + stone top",
-    trend: "Pinterest · Custom Cabinets",
-    blurb:
-      "Floor-to-ceiling custom cabinets with a marble island — Dream Home kitchen content for Luxury Home Design boards.",
+    trend: "Kitchen",
+    blurb: "Floor-to-ceiling cabinets with a stone island.",
     details:
       "Cabinet layouts, stone tops, and window-wall coordination in one package.",
     image: "/scenes/sona-kitchen-cabinets.jpg",
@@ -759,7 +758,7 @@ export const signatureApplications = [
   {
     name: "Waterfall Island",
     stone: "Taj Mahal / Super White",
-    trend: "Pinterest · Kitchen Design",
+    trend: "Kitchen",
     blurb:
       "Mitred waterfall ends carry vein lines from countertop to floor for a monolithic residential island.",
     details:
@@ -770,7 +769,7 @@ export const signatureApplications = [
   {
     name: "Full-Height Splash",
     stone: "Taj Mahal / Cristallo",
-    trend: "Pinterest · Home Renovation",
+    trend: "Kitchen",
     blurb:
       "One continuous slab from counter to ceiling behind the range — no tile grout lines.",
     details:
@@ -781,7 +780,7 @@ export const signatureApplications = [
   {
     name: "Book-Matched Feature Wall",
     stone: "Patagonia / marble quartzite",
-    trend: "Pinterest · Luxury Home Design",
+    trend: "Living room",
     blurb:
       "Mirrored slab pairs create butterfly veining on fireplace, TV, or arrival walls.",
     details:
@@ -792,7 +791,7 @@ export const signatureApplications = [
   {
     name: "Primary Spa Wet Room",
     stone: "Sea Pearl / Mont Blanc",
-    trend: "Pinterest · Dream Home",
+    trend: "Bathroom",
     blurb:
       "Vanity tops, shower walls, and benches in one matched stone language.",
     details:
@@ -803,7 +802,7 @@ export const signatureApplications = [
   {
     name: "Courtyard & Pool Deck",
     stone: "Travertine / granite / sintered",
-    trend: "Pinterest · Modern Villa",
+    trend: "Courtyard",
     blurb:
       "Exterior paving and coping that continue the kitchen stone story outdoors.",
     details:
@@ -834,7 +833,7 @@ export const mansionApplications = [
     name: "Custom Kitchen Cabinets",
     stone: "Millwork + stone island",
     blurb:
-      "Kitchen Cabinets and Custom Cabinets that anchor Modern Villa renovations.",
+      "Cabinets and a stone island for the kitchen.",
     image: "/scenes/sona-great-room.jpg",
     alt: "Great room stone Interior Design",
   },
