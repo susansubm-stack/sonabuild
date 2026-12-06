@@ -171,7 +171,7 @@ export default function HomePage() {
             <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
               {processSteps.map((step) => (
                 <li key={step.step}>
-                  <p className="font-[family-name:var(--font-display)] text-4xl text-bronze/80">
+                  <p className="font-[family-name:var(--font-display)] text-4xl text-bronze">
                     {step.step}
                   </p>
                   <h3 className="mt-3 text-xl">{step.title}</h3>
@@ -266,23 +266,23 @@ export default function HomePage() {
         >
           <div className="mx-auto grid max-w-6xl gap-12 px-5 md:grid-cols-[0.9fr_1.1fr] md:px-8">
             <div>
-              <p className="text-sm tracking-[0.18em] text-bronze uppercase">
+              <p className="text-sm tracking-[0.18em] text-linen uppercase">
                 Enquiry
               </p>
               <h2 className="mt-3 text-3xl leading-tight md:text-5xl">
                 Request Building Materials Sourcing from China.
               </h2>
-              <p className="mt-4 text-mist/70 md:text-lg">
+              <p className="mt-4 text-mist/85 md:text-lg">
                 Tell us Home Renovation, Kitchen Cabinets, Windows and Doors,
                 or wholesale project scope — we return a China Building
                 Materials Supplier proposal.
               </p>
-              <div className="mt-10 space-y-4 text-sm text-mist/80">
+              <div className="mt-10 space-y-4 text-sm text-mist/90">
                 <ContactChatButtons />
                 <p>
                   Email{" "}
                   <a
-                    className="text-mist underline decoration-bronze/60 underline-offset-4"
+                    className="text-mist underline decoration-linen/80 underline-offset-4"
                     href={`mailto:${site.email}`}
                   >
                     {site.email}
@@ -291,14 +291,14 @@ export default function HomePage() {
                 <p>
                   Phone{" "}
                   <a
-                    className="text-mist underline decoration-bronze/60 underline-offset-4"
+                    className="text-mist underline decoration-linen/80 underline-offset-4"
                     href={`tel:${site.phoneTel}`}
                   >
                     {site.phoneDisplay}
                   </a>
                 </p>
                 <p>{site.companyLegalName}</p>
-                <p className="text-mist/60">{site.location}</p>
+                <p className="text-mist/80">{site.location}</p>
               </div>
             </div>
             <div className="rounded-sm bg-mist p-6 text-foreground md:p-8">

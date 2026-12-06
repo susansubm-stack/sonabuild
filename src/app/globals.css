@@ -46,6 +46,7 @@
   --color-bronze: var(--bronze);
   --color-linen: var(--linen);
   --color-graphite: var(--graphite);
+  --color-lilac: var(--lilac);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -56,45 +57,48 @@
 }
 
 :root {
-  /* RH-inspired American natural luxury — greige, graphite, oil-rubbed bronze */
-  --background: #d6d3cd;
-  --foreground: #1c1b19;
-  --mist: #ebe8e2;
-  --linen: #cfc9c0;
-  --stone: #8f897f;
-  --ink: #1c1b19;
-  --graphite: #2e2c29;
-  --bronze: #5e574c;
-  --card: #ebe8e2;
-  --card-foreground: #1c1b19;
-  --popover: #ebe8e2;
-  --popover-foreground: #1c1b19;
-  --primary: #1c1b19;
-  --primary-foreground: #ebe8e2;
-  --secondary: #c7c1b7;
-  --secondary-foreground: #1c1b19;
-  --muted: #cfc9c0;
-  --muted-foreground: #5c574f;
-  --accent: #5e574c;
-  --accent-foreground: #f3f0ea;
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: #b7b1a6;
-  --input: #b7b1a6;
-  --ring: #5e574c;
-  --chart-1: #1c1b19;
-  --chart-2: #5e574c;
-  --chart-3: #8f897f;
-  --chart-4: #5c574f;
-  --chart-5: #c7c1b7;
+  /* Quiet macaron — dusty sage, dusty rose, cream, warm taupe, powder lilac.
+     Dark values stay deep enough for cream type; rose and taupe stay dark
+     enough for small text on cream. */
+  --background: #efe7de;
+  --foreground: #3a332e;
+  --mist: #f7f2eb;
+  --linen: #e8d4c8;
+  --stone: #8a786e;
+  --ink: #2e2723;
+  --graphite: #455249;
+  --bronze: #7a4a46;
+  --lilac: #d9d2e2;
+  --card: #f7f2eb;
+  --card-foreground: #3a332e;
+  --popover: #f7f2eb;
+  --popover-foreground: #3a332e;
+  --primary: #3e4a43;
+  --primary-foreground: #f7f2eb;
+  --secondary: #e7d6cc;
+  --secondary-foreground: #3a332e;
+  --muted: #e6dbd1;
+  --muted-foreground: #5c514a;
+  --accent: #e4dce8;
+  --accent-foreground: #3a332e;
+  --destructive: #8a3a36;
+  --border: #d2c2b6;
+  --input: #8f7d75;
+  --ring: #7a4a46;
+  --chart-1: #3e4a43;
+  --chart-2: #7a4a46;
+  --chart-3: #8a786e;
+  --chart-4: #6a6270;
+  --chart-5: #e8d4c8;
   --radius: 0.15rem;
-  --sidebar: #ebe8e2;
-  --sidebar-foreground: #1c1b19;
-  --sidebar-primary: #1c1b19;
-  --sidebar-primary-foreground: #ebe8e2;
-  --sidebar-accent: #cfc9c0;
-  --sidebar-accent-foreground: #1c1b19;
-  --sidebar-border: #b7b1a6;
-  --sidebar-ring: #5e574c;
+  --sidebar: #f7f2eb;
+  --sidebar-foreground: #3a332e;
+  --sidebar-primary: #3e4a43;
+  --sidebar-primary-foreground: #f7f2eb;
+  --sidebar-accent: #e4dce8;
+  --sidebar-accent-foreground: #3a332e;
+  --sidebar-border: #d2c2b6;
+  --sidebar-ring: #7a4a46;
 }
 
 @layer base {
@@ -108,9 +112,10 @@
     @apply text-foreground antialiased;
     background-color: var(--background);
     background-image:
-      radial-gradient(ellipse 110% 70% at 8% -8%, rgb(235 232 226 / 0.9), transparent 52%),
-      radial-gradient(ellipse 80% 50% at 100% 5%, rgb(143 137 127 / 0.18), transparent 48%),
-      linear-gradient(180deg, #d6d3cd 0%, #cdc9c2 45%, #d6d3cd 100%);
+      radial-gradient(ellipse 100% 62% at 0% -10%, color-mix(in srgb, var(--linen) 78%, transparent), transparent 54%),
+      radial-gradient(ellipse 62% 46% at 100% 0%, color-mix(in srgb, var(--graphite) 18%, transparent), transparent 50%),
+      radial-gradient(ellipse 42% 34% at 76% 100%, color-mix(in srgb, var(--lilac) 62%, transparent), transparent 54%),
+      linear-gradient(180deg, var(--background) 0%, #e6dbd0 46%, var(--background) 100%);
   }
   h1,
   h2,

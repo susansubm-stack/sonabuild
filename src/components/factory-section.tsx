@@ -36,17 +36,17 @@ export function FactorySection({
 
         <div className="mt-10 grid gap-6 border border-border/80 bg-graphite p-6 text-mist md:grid-cols-2 md:p-8">
           <div>
-            <p className="text-xs tracking-[0.16em] text-white/60 uppercase">
+            <p className="text-xs tracking-[0.16em] text-mist/80 uppercase">
               Legal entity
             </p>
             <p className="mt-2 font-medium">{company.legalName}</p>
-            <p className="mt-4 text-xs tracking-[0.16em] text-white/60 uppercase">
+            <p className="mt-4 text-xs tracking-[0.16em] text-mist/80 uppercase">
               Operations
             </p>
-            <p className="mt-2 text-sm text-white/80">{company.location}</p>
+            <p className="mt-2 text-sm text-mist">{company.location}</p>
           </div>
           <div>
-            <p className="text-xs tracking-[0.16em] text-white/60 uppercase">
+            <p className="text-xs tracking-[0.16em] text-mist/80 uppercase">
               Instant chat
             </p>
             <div className="mt-3">
@@ -55,12 +55,12 @@ export function FactorySection({
             <p className="mt-4">
               <a
                 href={`mailto:${site.email}`}
-                className="text-sm text-white/90 underline decoration-white/30 underline-offset-4"
+                className="text-sm text-mist underline decoration-linen/70 underline-offset-4"
               >
                 {site.email}
               </a>
             </p>
-            <p className="mt-2 text-sm text-white/75">
+            <p className="mt-2 text-sm text-mist/90">
               Phone {site.phoneDisplay}
             </p>
           </div>
@@ -101,7 +101,7 @@ export function FactorySection({
             href="/#enquiry"
             className={cn(
               buttonVariants({ size: "lg" }),
-              "h-11 bg-graphite px-6 text-white hover:bg-graphite/90",
+              "h-11 bg-graphite px-6 text-mist hover:bg-graphite/90",
             )}
           >
             Request wholesale materials quote

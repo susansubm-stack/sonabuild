@@ -20,7 +20,7 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-[0.7rem] tracking-[0.22em] text-[#ebe8e2]/75 uppercase transition-colors hover:text-[#ebe8e2]"
+              className="text-[0.7rem] tracking-[0.22em] text-mist/85 uppercase transition-colors hover:text-mist"
             >
               {link.label}
             </Link>
@@ -30,7 +30,7 @@ export function SiteHeader() {
           href="/#enquiry"
           className={cn(
             buttonVariants({ size: "sm" }),
-            "h-9 rounded-none border border-[#ebe8e2]/35 bg-transparent px-4 text-[0.7rem] tracking-[0.16em] text-[#ebe8e2] uppercase hover:bg-[#ebe8e2]/10",
+            "h-9 rounded-none border border-mist/45 bg-transparent px-4 text-[0.7rem] tracking-[0.16em] text-mist uppercase hover:bg-mist/10",
           )}
         >
           Project brief

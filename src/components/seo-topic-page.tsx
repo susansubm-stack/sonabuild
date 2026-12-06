@@ -73,13 +73,13 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
             <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/35" />
           </div>
           <div className="relative mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-            <p className="text-sm tracking-[0.18em] text-bronze uppercase">
+            <p className="text-sm tracking-[0.18em] text-linen uppercase">
               {site.formalName} · {site.taglineSecondary}
             </p>
             <h1 className="mt-4 max-w-3xl font-[family-name:var(--font-display)] text-4xl leading-tight md:text-6xl">
               {page.h1}
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-mist/80 md:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-mist/90 md:text-lg">
               {page.intro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
