@@ -5,6 +5,7 @@ import { EnquiryForm } from "@/components/enquiry-form";
 import { BrandPillars } from "@/components/brand-pillars";
 import { HomeHero } from "@/components/home-hero";
 import { SiteFooter } from "@/components/site-footer";
+import { ShippedProject } from "@/components/shipped-project";
 import { SiteHeader } from "@/components/site-header";
 import { SignatureStoneGallery } from "@/components/signature-stone-gallery";
 import {
@@ -29,6 +30,8 @@ export default function HomePage() {
 
       <main className="flex-1">
         <HomeHero />
+
+        <ShippedProject />
 
         <BrandPillars />
 
@@ -270,15 +273,13 @@ export default function HomePage() {
                 Enquiry
               </p>
               <h2 className="mt-3 text-3xl leading-tight md:text-5xl">
-                Request Building Materials Sourcing from China.
+                Send the project by email.
               </h2>
               <p className="mt-4 text-muted-foreground md:text-lg">
-                Tell us Home Renovation, Kitchen Cabinets, Windows and Doors,
-                or wholesale project scope — we return a China Building
-                Materials Supplier proposal.
+                Include drawings or photos, materials, thickness and edge,
+                quantities, destination, and timeline.
               </p>
               <div className="mt-10 space-y-4 text-sm text-foreground/85">
-                <ContactChatButtons />
                 <p>
                   Email{" "}
                   <a
@@ -288,6 +289,7 @@ export default function HomePage() {
                     {site.email}
                   </a>
                 </p>
+                <ContactChatButtons />
                 <p>
                   Phone{" "}
                   <a

@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/json-ld";
 import { PageHeader } from "@/components/page-header";
 import { SiteFooter } from "@/components/site-footer";
 import { FactorySection } from "@/components/factory-section";
+import { ShippedProject } from "@/components/shipped-project";
 import { SignatureStoneGallery } from "@/components/signature-stone-gallery";
 import {
   MansionApplicationsGallery,
@@ -167,7 +168,12 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
         {page.slug === "luxury-estate-stone" ? (
           <MansionApplicationsGallery />
         ) : null}
-        {page.slug === "factory" ? <FactorySection /> : null}
+        {page.slug === "factory" ? (
+          <>
+            <ShippedProject />
+            <FactorySection />
+          </>
+        ) : null}
       </main>
       <SiteFooter />
     </>

@@ -29,6 +29,39 @@ export const company = {
   ],
 } as const;
 
+/** Georgia order. Photos of the table, cabinets, and chairs belong to Texas. */
+export const georgiaShipment = {
+  destination: "Georgia, USA",
+  categories: ["Furniture", "Doors and windows", "Stone"],
+  doorsWindowsLeadTime: "30–35 days",
+  briefItems: [
+    "Drawings or photos",
+    "Materials",
+    "Thickness and edge",
+    "Quantities",
+    "Destination",
+    "Timeline",
+  ],
+} as const;
+
+/** Table, cabinets, and chairs. Not the Georgia order. */
+export const texasProject = {
+  destination: "Texas",
+  cabinetPhoto: "/projects/texas-cabinets.jpg",
+  cabinetPhotoAlt: "White and sage shaker cabinets for the Texas project",
+  stoneSlabPhoto: "/projects/stone-table-slab.jpg",
+  stoneSlabAlt: "Stone slab for the Texas table",
+  stoneSlabYardPhoto: "/projects/stone-table-slab-yard.jpg",
+  stoneSlabYardAlt: "Backlit stone slab for the Texas table",
+  stoneTableVideo: "/projects/stone-table.mp4",
+  stoneTablePoster: "/projects/stone-table-poster.jpg",
+  stoneEdgeVideo: "/projects/stone-table-edge.mp4",
+  chairArmVideo: "/projects/chair-arm.mp4",
+  chairArmPoster: "/projects/chair-arm-poster.jpg",
+  chairSwivelVideo: "/projects/chair-swivel.mp4",
+  chairSwivelPoster: "/projects/chair-swivel-poster.jpg",
+} as const;
+
 /** Dual pillars that guide the entire brand and site narrative */
 export const brandPillars = [
   {
