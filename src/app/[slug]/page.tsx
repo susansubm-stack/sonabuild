@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { KitchenMaterialsPage } from "@/components/kitchen-materials-page";
 import { SeoTopicPage } from "@/components/seo-topic-page";
 import { seoPages, site } from "@/lib/site";
 
@@ -41,5 +42,8 @@ export default async function TopicPage({ params }: Props) {
   const { slug } = await params;
   const page = findPage(slug);
   if (!page) notFound();
+  if (page.slug === "kitchen-countertops") {
+    return <KitchenMaterialsPage page={page} />;
+  }
   return <SeoTopicPage page={page} />;
 }

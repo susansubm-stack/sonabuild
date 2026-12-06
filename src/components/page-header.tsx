@@ -30,7 +30,7 @@ export function PageHeader() {
           href="/#enquiry"
           className={cn(
             buttonVariants({ size: "sm" }),
-            "h-9 rounded-none bg-ink px-4 text-[0.7rem] tracking-[0.16em] text-mist uppercase hover:bg-ink/90",
+            "h-9 rounded-none border border-foreground/25 bg-transparent px-4 text-[0.7rem] tracking-[0.16em] text-foreground uppercase hover:bg-foreground/5",
           )}
         >
           Project brief

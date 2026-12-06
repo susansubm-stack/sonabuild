@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ContactChatButtons } from "@/components/contact-chat-buttons";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { BrandPillars } from "@/components/brand-pillars";
-import { HomeHero, LookSwitcher, parseHomeLook } from "@/components/home-hero";
+import { HomeHero } from "@/components/home-hero";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SignatureStoneGallery } from "@/components/signature-stone-gallery";
@@ -22,20 +22,13 @@ import {
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-export default async function HomePage({
-  searchParams,
-}: {
-  searchParams: Promise<{ look?: string | string[] }>;
-}) {
-  const look = parseHomeLook((await searchParams).look);
-
+export default function HomePage() {
   return (
     <>
-      <SiteHeader look={look} />
-      <LookSwitcher look={look} />
+      <SiteHeader />
 
       <main className="flex-1">
-        <HomeHero look={look} />
+        <HomeHero />
 
         <BrandPillars />
 
