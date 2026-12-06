@@ -63,9 +63,7 @@ export function SignatureStoneGallery({
             href={compact ? "/signature-stone" : "/#enquiry"}
             className={cn(buttonVariants({ size: "lg" }), "h-11 px-6")}
           >
-            {compact
-              ? "View all signature scenes"
-              : "Request a scene material proposal"}
+            {compact ? "See the rooms" : "Send drawings"}
           </Link>
         </div>
       </div>
