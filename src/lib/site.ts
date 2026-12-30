@@ -29,6 +29,43 @@ export const company = {
   ],
 } as const;
 
+/** Condensed public copy for company, project, and page questions. */
+export const condensedCopy = {
+  companyQuestion: "Who is behind SonaBuild?",
+  companyAnswer:
+    "SonaBuild is operated by FOSHAN CIJI TECHNOLOGY CO., LTD in Foshan, Guangdong, China. We coordinate building materials for whole-house projects, from selection and shop drawings to inspection and export packing.",
+  recentProjectTitle: "US Home: Glass Wardrobes and a Dark Countertop",
+  recentProjectBody:
+    "For a home in the United States, we made dark-framed glass wardrobes with lighting and a dark countertop with a rectangular cutout. These photos were taken during production in November and December 2026, before installation.",
+  wholeHouseQuestion:
+    "Can one company coordinate the doors, windows, cabinets, and stone for the whole house?",
+  wholeHouseAnswer:
+    "Yes. We plan them together from your drawings and check the pieces before export packing.",
+  wardrobeFinishesQuestion: "What finishes are available for wardrobes?",
+  wardrobeFinishesAnswer:
+    "It depends on the design, including wood grain and dark-framed glass with lighting.",
+  wardrobeDrawingsQuestion: "Can wardrobes be made from my drawings?",
+  wardrobeDrawingsAnswer: "Yes. Send the bedroom plan and the ceiling height.",
+  kitchenProjectQuestion: "Can I see a real kitchen project?",
+  kitchenProjectAnswer:
+    "See the dark countertop in the US home project on the homepage.",
+  stoneCutsQuestion: "Can you cut stone to my drawings?",
+  stoneCutsAnswer: "Yes. We plan the cuts, edges, and cutouts from shop drawings.",
+  stonePhotosQuestion: "Can I see the stone before it is cut?",
+  stonePhotosAnswer: "Yes. We send photos before cutting.",
+  stoneProjectQuestion: "Can I see a real stone project?",
+  stoneProjectAnswer:
+    "See the dark countertop in the US home project on the homepage.",
+  stoneChoicesQuestion: "Which stones can I choose?",
+  stoneChoicesAnswer:
+    "Marble, granite, quartz, and quartzite. Courtyard paving and steps can continue the indoor stone outside.",
+  startQuestion: "How do I get started?",
+  stonePhoto: "/projects/stone.jpg",
+  stonePhotoAlt: "Dark countertop with a rectangular cutout",
+  wardrobePhoto: "/projects/wardrobe.jpg",
+  wardrobePhotoAlt: "Dark-framed glass wardrobes with lighting",
+} as const;
+
 /** Dual pillars that guide the entire brand and site narrative */
 export const brandPillars = [
   {

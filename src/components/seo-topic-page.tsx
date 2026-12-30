@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
+import { PageAnswers } from "@/components/page-answers";
 import { PageHeader } from "@/components/page-header";
 import { SiteFooter } from "@/components/site-footer";
 import { FactorySection } from "@/components/factory-section";
@@ -10,7 +11,7 @@ import {
   QuartziteGallery,
 } from "@/components/stone-galleries";
 import { buttonVariants } from "@/components/ui/button";
-import { company, seoPages, site } from "@/lib/site";
+import { company, condensedCopy, seoPages, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 type SeoPage = (typeof seoPages)[number];
@@ -159,6 +160,48 @@ export function SeoTopicPage({ page }: { page: SeoPage }) {
           <MansionApplicationsGallery />
         ) : null}
         {page.slug === "factory" ? <FactorySection /> : null}
+        {page.slug === "marble-granite-quartz" ? (
+          <PageAnswers
+            items={[
+              {
+                question: condensedCopy.stoneCutsQuestion,
+                answer: condensedCopy.stoneCutsAnswer,
+              },
+              {
+                question: condensedCopy.stonePhotosQuestion,
+                answer: condensedCopy.stonePhotosAnswer,
+              },
+              {
+                question: condensedCopy.stoneProjectQuestion,
+                answer: condensedCopy.stoneProjectAnswer,
+                href: "/#recent-project",
+              },
+            ]}
+          />
+        ) : null}
+        {page.slug === "courtyard-patio-stone" ? (
+          <PageAnswers
+            items={[
+              {
+                question: condensedCopy.stoneChoicesQuestion,
+                answer: "Marble, granite, quartz, and quartzite.",
+              },
+              {
+                question: condensedCopy.stoneCutsQuestion,
+                answer: condensedCopy.stoneCutsAnswer,
+              },
+              {
+                question: condensedCopy.stonePhotosQuestion,
+                answer: condensedCopy.stonePhotosAnswer,
+              },
+              {
+                question: condensedCopy.stoneProjectQuestion,
+                answer: condensedCopy.stoneProjectAnswer,
+                href: "/#recent-project",
+              },
+            ]}
+          />
+        ) : null}
       </main>
       <SiteFooter />
     </>

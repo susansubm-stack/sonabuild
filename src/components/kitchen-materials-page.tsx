@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
+import { PageAnswers } from "@/components/page-answers";
 import { PageHeader } from "@/components/page-header";
 import { SiteFooter } from "@/components/site-footer";
 import { buttonVariants } from "@/components/ui/button";
-import { company, site } from "@/lib/site";
+import { company, condensedCopy, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 type KitchenPage = {
@@ -150,6 +151,16 @@ export function KitchenMaterialsPage({ page }: { page: KitchenPage }) {
             </ol>
           </div>
         </section>
+
+        <PageAnswers
+          items={[
+            {
+              question: condensedCopy.kitchenProjectQuestion,
+              answer: condensedCopy.kitchenProjectAnswer,
+              href: "/#recent-project",
+            },
+          ]}
+        />
       </main>
       <SiteFooter />
     </>
