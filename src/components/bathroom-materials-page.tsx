@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
+import { PageAnswers } from "@/components/page-answers";
 import { PageHeader } from "@/components/page-header";
 import { SiteFooter } from "@/components/site-footer";
 import { buttonVariants } from "@/components/ui/button";
@@ -151,6 +152,8 @@ export function BathroomMaterialsPage({ page }: { page: BathPage }) {
             Request a bathroom proposal
           </Link>
         </section>
+
+        <PageAnswers items={[]} />
       </main>
       <SiteFooter />
     </>

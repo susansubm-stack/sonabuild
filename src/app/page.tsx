@@ -3,7 +3,9 @@ import Link from "next/link";
 import { ContactChatButtons } from "@/components/contact-chat-buttons";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { BrandPillars } from "@/components/brand-pillars";
+import { CompanyNote } from "@/components/company-note";
 import { HomeHero } from "@/components/home-hero";
+import { RecentProject } from "@/components/recent-project";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { collections, site } from "@/lib/site";
@@ -17,6 +19,10 @@ export default function HomePage() {
         <HomeHero />
 
         <BrandPillars />
+
+        <CompanyNote />
+
+        <RecentProject />
 
         {/* Collections */}
         <section id="collections" className="scroll-mt-8 py-20 md:py-28">
