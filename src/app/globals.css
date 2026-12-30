@@ -59,7 +59,7 @@
 :root {
   /* Quiet macaron — cream, dusty rose, warm taupe, powder lilac.
      The homepage hero stays light. Bands use rose, not black or sage green. */
-  --background: #efe7de;
+  --background: #e3e6d4;
   --foreground: #3a332e;
   --mist: #f7f2eb;
   --linen: #e8d4c8;
@@ -114,7 +114,7 @@
       radial-gradient(ellipse 100% 62% at 0% -10%, color-mix(in srgb, var(--linen) 78%, transparent), transparent 54%),
       radial-gradient(ellipse 62% 46% at 100% 0%, color-mix(in srgb, var(--graphite) 18%, transparent), transparent 50%),
       radial-gradient(ellipse 42% 34% at 76% 100%, color-mix(in srgb, var(--lilac) 62%, transparent), transparent 54%),
-      linear-gradient(180deg, var(--background) 0%, #e6dbd0 46%, var(--background) 100%);
+      linear-gradient(180deg, var(--background) 0%, var(--background) 46%, var(--background) 100%);
   }
   h1,
   h2,
